@@ -1,0 +1,22 @@
+# Relevance analysis of top upregulated and downregulated genes
+
+- Fabp6: High Relevance with HPA gut max 4264.5 nTPM and PubMed combined count 35; found in Proximal Colon.
+- Abcg8: High Relevance with HPA gut max 29.6 nTPM and PubMed combined count 267; found in Jejunum; Terminal Ileum.
+- Fabp1: High Relevance with HPA gut max 5139.5 nTPM and PubMed combined count 92; found in Duodenum; Jejunum.
+- Plin2: High Relevance with HPA gut max 175.1 nTPM and PubMed combined count 70; found in Duodenum.
+- Cpt1a: High Relevance with HPA gut max 67.2 nTPM and PubMed combined count 135; found in Duodenum.
+- Klf4: High Relevance with HPA gut max 81.8 nTPM and PubMed combined count 731; found in Duodenum; Terminal Ileum.
+- Mttp: High Relevance with HPA gut max 259.2 nTPM and PubMed combined count 90; found in Duodenum; Terminal Ileum.
+- Abcg5: High Relevance with HPA gut max 45.0 nTPM and PubMed combined count 346; found in Jejunum; Terminal Ileum.
+- Cldn4: High Relevance with HPA gut max 215.5 nTPM and PubMed combined count 212; found in Duodenum; Proximal Colon.
+- Lipa: High Relevance with HPA gut max 214.2 nTPM and PubMed combined count 42; found in Terminal Ileum.
+- Apoa4: High Relevance with HPA gut max 2929.9 nTPM and PubMed combined count 60; found in Jejunum.
+- Muc13: High Relevance with HPA gut max 579.0 nTPM and PubMed combined count 92; found in Duodenum.
+- Alpi: High Relevance with HPA gut max 133.1 nTPM and PubMed combined count 26; found in Jejunum; Terminal Ileum.
+- Cldn15: High Relevance with HPA gut max 244.4 nTPM and PubMed combined count 27; found in Jejunum; Proximal Colon; Terminal Ileum.
+- Cpt2: High Relevance with HPA gut max 33.2 nTPM and PubMed combined count 26; found in Proximal Colon.
+- Pigr: High Relevance with HPA gut max 2479.3 nTPM and PubMed combined count 405; found in Jejunum; Proximal Colon.
+- Dgat1: High Relevance with HPA gut max 34.8 nTPM and PubMed combined count 145; found in Terminal Ileum.
+- Npc1l1: High Relevance with HPA gut max 51.0 nTPM and PubMed combined count 451; found in Duodenum; Jejunum; Proximal Colon.
+- Apob: High Relevance with HPA gut max 286.7 nTPM and PubMed combined count 504; found in Proximal Colon.
+- Epcam: High Relevance with HPA gut max 756.2 nTPM and PubMed combined count 2709; found in Jejunum; Proximal Colon; Terminal Ileum.

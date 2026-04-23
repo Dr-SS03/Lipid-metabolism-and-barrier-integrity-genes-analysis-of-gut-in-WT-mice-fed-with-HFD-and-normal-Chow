@@ -1,0 +1,68 @@
+gene,gut_sections,directions,panels,best_padj,max_abs_log2fc,pubmed_gut_count,pubmed_function_count,pubmed_combined_count,literature_support,evidence_score,overall_relevance,hpa_small_intestine_ntpm,hpa_colon_ntpm,hpa_stomach_ntpm,hpa_gut_max_ntpm,hpa_top_tissue,hpa_top_tissue_ntpm,hpa_best_gut_rank,hpa_support
+Fabp6,Proximal Colon,up,lipid metabolism,2.871175259008529e-05,5.037294144433036,59,82,35,Strong Literature,6,High Relevance,4264.5,0.5,0.2,4264.5,small intestine,4264.5,1.0,Strong Gut Expression
+Abcg8,Jejunum; Terminal Ileum,up,lipid metabolism,0.00324190129596,0.8440373137016377,294,666,267,Strong Literature,6,High Relevance,29.6,0.2,0.2,29.6,liver,34.8,2.0,Strong Gut Expression
+Fabp1,Duodenum; Jejunum,up,lipid metabolism,0.0046617595944008,2.45803795656669,140,455,92,Strong Literature,6,High Relevance,4460.8,5139.5,14.8,5139.5,liver,12176.2,2.0,Strong Gut Expression
+Plin2,Duodenum,up,lipid metabolism,0.0057508080119892,1.8268972811767623,74,602,70,Strong Literature,6,High Relevance,175.1,33.1,19.0,175.1,liver,845.8,3.0,Strong Gut Expression
+Cpt1a,Duodenum,up,lipid metabolism,0.0057508080119892,0.9305726993098916,162,1462,135,Strong Literature,6,High Relevance,67.2,63.2,33.7,67.2,small intestine,67.2,1.0,Strong Gut Expression
+Klf4,Duodenum; Terminal Ileum,down; up,barrier integrity,0.010175895105122,1.0674312116718765,854,315,731,Strong Literature,6,High Relevance,38.1,81.8,54.8,81.8,esophagus,96.0,3.0,Strong Gut Expression
+Mttp,Duodenum; Terminal Ileum,up,lipid metabolism,0.0122049083441256,1.1238118783436697,105,331,90,Strong Literature,6,High Relevance,259.2,0.1,0.7,259.2,small intestine,259.2,1.0,Strong Gut Expression
+Abcg5,Jejunum; Terminal Ileum,up,lipid metabolism,0.0160247409604656,0.9237623454410292,380,860,346,Strong Literature,6,High Relevance,45.0,0.0,0.1,45.0,liver,47.2,2.0,Strong Gut Expression
+Cldn4,Duodenum; Proximal Colon,down,barrier integrity,0.0187002455051644,1.6066949855612789,231,222,212,Strong Literature,6,High Relevance,179.5,215.5,10.7,215.5,urinary bladder,282.7,2.0,Strong Gut Expression
+Lipa,Terminal Ileum,up,lipid metabolism,0.0230004207009209,0.4220690077877979,54,290,42,Strong Literature,6,High Relevance,214.2,63.5,32.3,214.2,spleen,375.3,2.0,Strong Gut Expression
+Apoa4,Jejunum,up,lipid metabolism,0.046942232197539,1.8150287775083047,73,233,60,Strong Literature,6,High Relevance,2929.9,0.0,4.4,2929.9,small intestine,2929.9,1.0,Strong Gut Expression
+Muc13,Duodenum,down,barrier integrity,0.0566668462884341,1.1464195437466025,118,138,92,Strong Literature,6,High Relevance,579.0,285.7,33.4,579.0,duodenum,579.0,1.0,Strong Gut Expression
+Alpi,Jejunum; Terminal Ileum,up,barrier integrity,0.0777167740093335,1.2238356622054614,53,22,26,Strong Literature,6,High Relevance,133.1,4.1,0.3,133.1,duodenum,133.1,1.0,Strong Gut Expression
+Cldn15,Jejunum; Proximal Colon; Terminal Ileum,down; up,barrier integrity,0.0815919524267582,0.3842944663321446,34,26,27,Strong Literature,6,High Relevance,244.4,13.2,4.2,244.4,duodenum,244.4,1.0,Strong Gut Expression
+Cpt2,Proximal Colon,down,lipid metabolism,0.0932184819916324,0.2761222483085683,42,440,26,Strong Literature,6,High Relevance,30.5,33.2,17.4,33.2,liver,85.2,2.0,Strong Gut Expression
+Pigr,Jejunum; Proximal Colon,down; up,barrier integrity,0.1083005397256991,0.6038779795301972,492,99,405,Strong Literature,6,High Relevance,2479.3,1586.4,390.8,2479.3,duodenum,2479.3,1.0,Strong Gut Expression
+Dgat1,Terminal Ileum,up,lipid metabolism,0.1326773897287455,0.5717732721118027,183,880,145,Strong Literature,6,High Relevance,34.8,6.9,3.8,34.8,duodenum,34.8,1.0,Strong Gut Expression
+Npc1l1,Duodenum; Jejunum; Proximal Colon,down; up,lipid metabolism,0.1485422747220741,0.5958252659332968,474,742,451,Strong Literature,6,High Relevance,51.0,0.0,1.4,51.0,duodenum,51.0,1.0,Strong Gut Expression
+Apob,Proximal Colon,up,lipid metabolism,0.1599584303448721,0.5401474414422482,728,7931,504,Strong Literature,6,High Relevance,286.7,0.0,0.3,286.7,liver,1114.1,2.0,Strong Gut Expression
+Epcam,Jejunum; Proximal Colon; Terminal Ileum,down; up,barrier integrity,0.1641861402459112,0.2293757462575207,2869,235,2709,Strong Literature,6,High Relevance,725.1,756.2,162.8,756.2,colon,756.2,1.0,Strong Gut Expression
+Acsl5,Proximal Colon; Terminal Ileum,down; up,lipid metabolism,0.1658153761523823,0.227584680165666,45,136,27,Strong Literature,6,High Relevance,405.8,107.2,42.1,405.8,small intestine,405.8,1.0,Strong Gut Expression
+Tjp2,Jejunum,up,barrier integrity,0.1684731285721516,0.1024854147099934,42,80,36,Strong Literature,6,High Relevance,51.4,36.6,55.2,55.2,liver,60.7,2.0,Strong Gut Expression
+Dsg2,Duodenum; Terminal Ileum,down; up,barrier integrity,0.2142951263168521,0.2687216469818994,139,49,135,Strong Literature,6,High Relevance,79.9,99.0,73.1,99.0,parathyroid gland,148.5,2.0,Strong Gut Expression
+Tff3,Duodenum,up,barrier integrity,0.2203380472596868,0.3017373425682397,520,259,366,Strong Literature,6,High Relevance,408.4,509.9,9.7,509.9,colon,509.9,1.0,Strong Gut Expression
+Cgn,Jejunum; Terminal Ileum,up,barrier integrity,0.2289425318702346,0.1621738161960801,95,123,75,Strong Literature,6,High Relevance,53.1,34.8,28.7,53.1,small intestine,53.1,1.0,Strong Gut Expression
+Muc1,Proximal Colon,up,barrier integrity,0.2922637715770501,0.138268880820054,2247,3098,1838,Strong Literature,6,High Relevance,21.8,103.4,835.1,835.1,stomach,835.1,1.0,Strong Gut Expression
+Vil1,Jejunum; Terminal Ileum,up,barrier integrity,0.3078268406873468,0.4980094178598451,67,23,49,Strong Literature,6,High Relevance,410.7,164.6,6.5,410.7,small intestine,410.7,1.0,Strong Gut Expression
+Muc2,Terminal Ileum,down,barrier integrity,0.3078268406873468,0.3145199280951916,3179,2961,2146,Strong Literature,6,High Relevance,75.3,125.7,0.2,125.7,colon,125.7,1.0,Strong Gut Expression
+Dsc2,Terminal Ileum,down,barrier integrity,0.3078268406873468,0.2408014365859587,61,24,59,Strong Literature,6,High Relevance,41.8,49.2,42.4,49.2,esophagus,160.9,3.0,Strong Gut Expression
+F11r,Terminal Ileum,up,barrier integrity,0.3078268406873468,0.1978174756775055,36,34,34,Strong Literature,6,High Relevance,60.1,49.5,49.7,60.1,liver,68.8,3.0,Strong Gut Expression
+Cldn3,Terminal Ileum,down,barrier integrity,0.3159561699038301,0.3251669832520347,185,187,158,Strong Literature,6,High Relevance,101.7,83.1,1.3,101.7,small intestine,101.7,1.0,Strong Gut Expression
+Cldn7,Terminal Ileum,up,barrier integrity,0.323461618663667,0.1691585607520389,111,83,98,Strong Literature,6,High Relevance,148.7,164.3,4.9,164.3,colon,164.3,1.0,Strong Gut Expression
+Slc10a2,Jejunum,down,lipid metabolism,0.3480741260484872,0.0814311030748949,89,57,42,Strong Literature,6,High Relevance,49.3,0.1,0.0,49.3,small intestine,49.3,1.0,Strong Gut Expression
+Cdh1,Jejunum; Proximal Colon,down,barrier integrity,0.3673747192990739,0.2800726796713531,1272,180,1100,Strong Literature,6,High Relevance,126.1,119.6,98.4,126.1,parathyroid gland,186.0,3.0,Strong Gut Expression
+Pparg,Terminal Ileum,down,lipid metabolism,0.5107760513545685,0.030881646366216,277,1182,208,Strong Literature,6,High Relevance,21.5,47.8,33.1,47.8,adipose tissue,153.2,3.0,Strong Gut Expression
+Cd36,Terminal Ileum,down,lipid metabolism,0.5966386563207332,0.233834301204843,745,4619,607,Strong Literature,6,High Relevance,112.7,38.0,29.5,112.7,adipose tissue,1439.4,10.0,Strong Gut Expression
+Reg3g,Duodenum; Jejunum; Terminal Ileum,down,barrier integrity,0.0001233200354614,5.2171213910196785,100,58,76,Strong Literature,5,High Relevance,4.3,0.0,0.0,4.3,epididymis,156.2,5.0,Moderate Gut Expression
+Ppara,Duodenum; Jejunum,up,lipid metabolism,0.0046617595944008,0.5121442806523187,109,709,84,Strong Literature,5,High Relevance,18.1,10.7,5.5,18.1,tongue,39.7,6.0,Moderate Gut Expression
+Abca1,Duodenum; Jejunum; Proximal Colon; Terminal Ileum,up,lipid metabolism,0.0102749058025974,0.5394889107006094,425,4325,398,Strong Literature,5,High Relevance,4.7,7.3,4.6,7.3,liver,36.2,17.0,Moderate Gut Expression
+Dgat2,Jejunum; Terminal Ileum,up,lipid metabolism,0.0160247409604656,1.1227446213771155,88,690,78,Strong Literature,5,High Relevance,13.7,8.4,12.0,13.7,adipose tissue,447.0,10.0,Moderate Gut Expression
+Fasn,Duodenum; Terminal Ileum,down,lipid metabolism,0.0162007574505892,0.4004912107648,432,3217,381,Strong Literature,5,High Relevance,10.9,8.6,12.1,12.1,adipose tissue,261.0,14.0,Moderate Gut Expression
+Acsl1,Jejunum; Proximal Colon,down; up,lipid metabolism,0.021702952834766,0.3159650051276726,69,462,60,Strong Literature,5,High Relevance,28.3,20.1,36.4,36.4,liver,1068.9,23.0,Moderate Gut Expression
+Srebf1,Jejunum,up,lipid metabolism,0.0419579027545458,0.9295203662762191,101,672,93,Strong Literature,5,High Relevance,27.1,12.0,14.0,27.1,salivary gland,84.5,4.0,Moderate Gut Expression
+Mogat2,Proximal Colon,down,lipid metabolism,0.0577212310458013,0.4469048692321836,12,28,9,Moderate Literature,5,High Relevance,45.4,13.0,0.7,45.4,small intestine,45.4,1.0,Strong Gut Expression
+Srebf2,Duodenum,down,lipid metabolism,0.0783017263223425,0.28853933554342,32,273,28,Strong Literature,5,High Relevance,38.5,40.2,43.6,43.6,cerebral cortex,66.7,8.0,Moderate Gut Expression
+Defa5,Jejunum,down,barrier integrity,0.0815919524267582,1.1925877695861615,52,14,19,Moderate Literature,5,High Relevance,7985.5,10.9,0.1,7985.5,small intestine,7985.5,1.0,Strong Gut Expression
+Abcg1,Duodenum; Jejunum; Proximal Colon,down; up,lipid metabolism,0.0932184819916324,0.0924127931674676,110,1426,107,Strong Literature,5,High Relevance,20.7,13.2,15.0,20.7,spleen,29.4,6.0,Moderate Gut Expression
+Jam2,Duodenum; Jejunum; Proximal Colon,up,barrier integrity,0.0996313421691648,0.2273079109571238,93,92,64,Strong Literature,5,High Relevance,6.5,6.5,4.6,6.5,placenta,59.6,23.0,Moderate Gut Expression
+Scarb1,Proximal Colon,down,lipid metabolism,0.1006262477025231,0.1056027990618448,32,296,24,Strong Literature,5,High Relevance,11.7,9.7,3.5,11.7,adrenal gland,235.6,9.0,Moderate Gut Expression
+Jam3,Duodenum; Proximal Colon,up,barrier integrity,0.1159630907457207,0.0832134159596452,30,36,27,Strong Literature,5,High Relevance,8.1,12.7,8.6,12.7,placenta,97.2,23.0,Moderate Gut Expression
+Slc27a4,Proximal Colon,down,lipid metabolism,0.1171474801576245,0.7725308068500589,14,64,11,Moderate Literature,5,High Relevance,63.0,17.0,9.0,63.0,duodenum,63.0,1.0,Strong Gut Expression
+Tjp3,Proximal Colon,down,barrier integrity,0.1190490257746345,0.5012867314845693,15,21,11,Moderate Literature,5,High Relevance,40.5,29.6,25.5,40.5,duodenum,40.5,1.0,Strong Gut Expression
+Tjp1,Duodenum; Jejunum; Terminal Ileum,up,barrier integrity,0.1616059277702966,0.095326582450496,245,319,216,Strong Literature,5,High Relevance,7.0,9.7,11.6,11.6,esophagus,34.0,22.0,Moderate Gut Expression
+Ldlr,Duodenum; Jejunum,down,lipid metabolism,0.1727355837823528,0.2799627154365018,405,5424,364,Strong Literature,5,High Relevance,22.2,18.1,34.5,34.5,liver,56.4,7.0,Moderate Gut Expression
+Cldn2,Jejunum; Terminal Ileum,down,barrier integrity,0.2289425318702346,0.2912373393539118,164,152,131,Strong Literature,5,High Relevance,23.0,1.9,7.3,23.0,choroid plexus,189.2,7.0,Moderate Gut Expression
+Acaca,Jejunum,down,lipid metabolism,0.2522908141890891,0.0267894140898907,106,541,100,Strong Literature,5,High Relevance,4.9,5.4,4.8,5.4,breast,20.9,20.0,Moderate Gut Expression
+Cldn8,Jejunum; Terminal Ileum,up,barrier integrity,0.3078268406873468,0.6602451048759983,37,48,29,Strong Literature,5,High Relevance,0.3,25.5,0.1,25.5,kidney,64.7,5.0,Moderate Gut Expression
+Ppard,Duodenum,down,lipid metabolism,0.3722530816381993,0.1428512346848689,35,177,30,Strong Literature,5,High Relevance,14.0,16.4,20.9,20.9,placenta,26.6,7.0,Moderate Gut Expression
+Lpl,Jejunum; Terminal Ileum,down,lipid metabolism,0.3891207415948549,0.5370360850840965,527,4262,327,Strong Literature,5,High Relevance,1.8,9.0,1.6,9.0,adipose tissue,880.1,16.0,Moderate Gut Expression
+Lipe,Jejunum; Proximal Colon,down; up,lipid metabolism,0.0275689080853521,0.4618830882419571,24,188,17,Moderate Literature,4,Moderate Relevance,7.1,5.8,2.3,7.1,adipose tissue,783.5,12.0,Moderate Gut Expression
+Acacb,Proximal Colon; Terminal Ileum,down,lipid metabolism,0.1612863543503133,0.2040159676133288,12,111,11,Moderate Literature,4,Moderate Relevance,9.1,9.5,9.4,9.5,adipose tissue,171.9,18.0,Moderate Gut Expression
+Cldn1,Jejunum; Proximal Colon,up,barrier integrity,0.1954628209401977,0.118256681825351,405,497,348,Strong Literature,4,Moderate Relevance,1.0,1.6,1.0,1.6,liver,289.7,28.0,Low Gut Expression
+Lipc,Jejunum; Terminal Ileum,down,lipid metabolism,0.2394624412553525,0.0054468056149345,22,318,16,Moderate Literature,4,Moderate Relevance,1.7,0.6,0.4,1.7,liver,159.9,5.0,Moderate Gut Expression
+Reg3b,Duodenum; Jejunum; Proximal Colon; Terminal Ileum,down; up,barrier integrity,0.001829778260815,6.4321473817862245,46,24,35,Strong Literature,3,Moderate Relevance,0.0,0.0,0.0,0.0,,0.0,,Not Detected In Gut
+Acadl,Duodenum; Terminal Ileum,down; up,lipid metabolism,0.0057508080119892,1.637248735821597,15,121,15,Moderate Literature,3,Moderate Relevance,0.0,0.1,2.3,2.3,liver,26.3,17.0,Low Gut Expression
+Muc3,Duodenum,up,barrier integrity,0.0058856027557302,3.144911565116109,259,275,186,Strong Literature,3,Moderate Relevance,0.0,0.0,0.0,0.0,,0.0,,Not Detected In Gut
+Scd1,Duodenum,up,lipid metabolism,0.0102749058025974,3.394581211769731,251,2066,223,Strong Literature,3,Moderate Relevance,0.0,0.0,0.0,0.0,,0.0,,Not Detected In Gut
